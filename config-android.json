@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "translate": {
+    "enabled": true
+  },
+  "filterLists": {
+    "hosts": "https://raw.githubusercontent.com/bigdargon/hostsVN/master/hosts",
+    "abpvn": "https://raw.githubusercontent.com/abpvn/abpvn/master/filter/abpvn.txt",
+    "easylist": "https://easylist.to/easylist/easylist.txt"
+  },
+  "notice": {
+    "id": "mau-chua-dung",
+    "message": {
+      "vi": "Nội dung thông báo",
+      "en": "Announcement text"
+    },
+    "expires": "2020-01-01",
+    "minVersionCode": 1,
+    "maxVersionCode": 1
+  },
+  "update": {
+    "versionCode": 1,
+    "versionName": "1.0",
+    "url": "https://github.com/trungkien263/zenread-config/releases/latest",
+    "notes": {
+      "vi": "Mô tả bản mới",
+      "en": "What is new"
+    }
+  },
+  "ads": {
+    "enabled": true,
+    "freeLaunches": 5,
+    "minInstallAgeHours": 24
+  },
+  "analytics": {
+    "enabled": true
+  }
+}
